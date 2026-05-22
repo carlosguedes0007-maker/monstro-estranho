@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="O Monstro Estranho — uma experiência sci-fi imersiva. A batalha para salvar a galáxia começa agora." />
+
+  <title>O Monstro Estranho — Experiência Sci-Fi</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Starfield Background -->
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+
+  <!-- ===== NAVEGAÇÃO ===== -->
+  <nav class="nav" id="main-nav">
+    <a href="#" class="nav__logo">Monstro Estranho</a>
+
+    <div class="nav__hamburger" id="nav-hamburger" aria-label="Abrir menu de navegação">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <ul class="nav__links" id="nav-links">
+      <li><a href="#hero-section" class="nav__link nav__link--active" id="nav-sobre">Sobre</a></li>
+      <li><a href="#noticias"     class="nav__link" id="nav-noticias">Notícias</a></li>
+      <li><a href="#galeria"      class="nav__link" id="nav-galeria">Galeria</a></li>
+      <li><a href="#downloads"    class="nav__link" id="nav-downloads">Downloads</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== SEÇÃO HERO ===== -->
+  <section class="hero" id="hero-section">
+
+    <!-- Ambient nebula glow -->
+    <div class="hero__ambient" aria-hidden="true"></div>
+
+    <!-- Monster Image Sequence (BACKGROUND — behind everything) -->
+    <div class="hero__media" id="hero-media">
+      <img class="hero__media-img" id="monster-display" alt="Animação do monstro alienígena" />
+    </div>
+
+    <!-- Dark gradient overlay on top of monster -->
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <!-- Subtle scanline CRT effect -->
+    <div class="hero__scanlines" aria-hidden="true"></div>
+
+    <!-- Hero Text Content — overlapping the monster with frosted glass -->
+    <div class="hero__content">
+      <div class="hero__glass">
+        <p class="hero__kicker">O</p>
+        <h1 class="hero__title">Monstro<br/>Estranho</h1>
+        <p class="hero__subtitle">
+          A batalha para salvar a galáxia de um mal ancestral começou.
+          A última esperança da humanidade está nas estrelas — e em você.
+        </p>
+        <button class="hero__cta" id="hero-cta" type="button">
+          Explorar Agora
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>Descer</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+  </section>
+
+  <!-- ===== SEÇÃO NOTÍCIAS ===== -->
+  <section class="noticias" id="noticias">
+    <div class="noticias__header">
+      <p class="noticias__kicker">Transmissões Interceptadas</p>
+      <h2 class="noticias__title">Registros de Destruição</h2>
+      <p class="noticias__desc">Relatórios oficiais da Frota Estelar sobre os ataques da criatura. Todos os registros foram recuperados de caixas-pretas e satélites de vigilância.</p>
+    </div>
+
+    <div class="noticias__grid">
+
+      <!-- Notícia 1 -->
+      <article class="noticia-card" id="noticia-1">
+        <div class="noticia-card__img-wrap">
+          <img src="imagens/noticias/noticia_nave_1.png" alt="Destroços do cruzador ESS Vanguard flutuando no espaço" class="noticia-card__img" loading="lazy" />
+          <div class="noticia-card__badge">Urgente</div>
+        </div>
+        <div class="noticia-card__body">
+          <time class="noticia-card__date" datetime="2247-03-14">14 MAR 2247</time>
+          <h3 class="noticia-card__title">Cruzador ESS Vanguard Destruído no Setor Omega-7</h3>
+          <p class="noticia-card__text">
+            O cruzador de classe Titan "ESS Vanguard" foi completamente destruído durante patrulha de rotina no Setor Omega-7. A criatura emergiu de um campo de asteroides e partiu a nave ao meio em questão de segundos. Dos 2.400 tripulantes, apenas 83 sobreviveram nas cápsulas de escape. A Frota Estelar classificou a zona como "Proibida" por tempo indeterminado.
+          </p>
+        </div>
+      </article>
+
+      <!-- Notícia 2 -->
+      <article class="noticia-card" id="noticia-2">
+        <div class="noticia-card__img-wrap">
+          <img src="imagens/noticias/noticia_nave_2.png" alt="Colônia espacial Arcadia sendo atacada" class="noticia-card__img" loading="lazy" />
+          <div class="noticia-card__badge noticia-card__badge--red">Catastrófico</div>
+        </div>
+        <div class="noticia-card__body">
+          <time class="noticia-card__date" datetime="2247-06-02">02 JUN 2247</time>
+          <h3 class="noticia-card__title">Colônia Arcadia Evacuada Após Ataque Devastador</h3>
+          <p class="noticia-card__text">
+            A estação colonial Arcadia, lar de mais de 50.000 civis, foi atacada sem aviso. A criatura perfurou os escudos de energia como se fossem papel e destruiu três dos cinco módulos habitacionais. A evacuação caótica deixou centenas de feridos. Imagens dos satélites mostram a criatura se alimentando dos reatores de fusão da estação.
+          </p>
+        </div>
+      </article>
+
+      <!-- Notícia 3 -->
+      <article class="noticia-card" id="noticia-3">
+        <div class="noticia-card__img-wrap">
+          <img src="imagens/noticias/noticia_nave_3.png" alt="Destroços de nave militar em planeta alienígena" class="noticia-card__img" loading="lazy" />
+          <div class="noticia-card__badge noticia-card__badge--purple">Investigação</div>
+        </div>
+        <div class="noticia-card__body">
+          <time class="noticia-card__date" datetime="2247-09-21">21 SET 2247</time>
+          <h3 class="noticia-card__title">Esquadrão Fênix Encontrado em Planeta Desconhecido</h3>
+          <p class="noticia-card__text">
+            Os destroços de seis caças do Esquadrão Fênix foram localizados na superfície de Kepler-442b, um planeta até então inexplorado. Vegetação bioluminescente alienígena já crescia sobre os destroços, sugerindo que as naves estavam ali há semanas. Nenhum corpo foi encontrado. As caixas-pretas revelaram gritos e uma frequência sonora desconhecida antes do silêncio total.
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== SEÇÃO ESTATÍSTICAS ===== -->
+  <section class="stats" id="estatisticas">
+    <div class="stats__grid">
+      <div class="stat" id="stat-naves">
+        <span class="stat__number" data-target="147">0</span>
+        <span class="stat__label">Naves Destruídas</span>
+      </div>
+      <div class="stat" id="stat-setores">
+        <span class="stat__number" data-target="23">0</span>
+        <span class="stat__label">Setores Bloqueados</span>
+      </div>
+      <div class="stat" id="stat-vitimas">
+        <span class="stat__number" data-target="84200">0</span>
+        <span class="stat__label">Vítimas Confirmadas</span>
+      </div>
+      <div class="stat" id="stat-avistamentos">
+        <span class="stat__number" data-target="312">0</span>
+        <span class="stat__label">Avistamentos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEÇÃO GALERIA ===== -->
+  <section class="galeria" id="galeria">
+    <div class="galeria__header">
+      <p class="galeria__kicker">Arquivos Visuais Recuperados</p>
+      <h2 class="galeria__title">Galeria</h2>
+      <p class="galeria__desc">Imagens capturadas por sondas, satélites e sobreviventes. Material classificado — acesso restrito à Frota Estelar.</p>
+    </div>
+
+    <div class="galeria__grid">
+      <div class="galeria__item" id="galeria-item-1">
+        <img src="imagens/galeria/galeria_1.png" alt="Retrato aproximado da criatura" class="galeria__img" loading="lazy" />
+        <div class="galeria__caption">Registro facial — Sonda Ares-IV</div>
+      </div>
+      <div class="galeria__item galeria__item--tall" id="galeria-item-2">
+        <img src="imagens/galeria/galeria_2.png" alt="Criatura atacando frota espacial" class="galeria__img" loading="lazy" />
+        <div class="galeria__caption">Batalha no Setor Omega-7</div>
+      </div>
+      <div class="galeria__item" id="galeria-item-3">
+        <img src="imagens/galeria/galeria_3.png" alt="Criatura emergindo de portal" class="galeria__img" loading="lazy" />
+        <div class="galeria__caption">Primeira aparição — Fenda Dimensional</div>
+      </div>
+      <div class="galeria__item galeria__item--wide" id="galeria-item-4">
+        <img src="imagens/galeria/galeria_4.png" alt="Silhueta do monstro contra sol moribundo" class="galeria__img" loading="lazy" />
+        <div class="galeria__caption">Silhueta capturada perto de Proxima Centauri</div>
+      </div>
+      <div class="galeria__item" id="galeria-item-5">
+        <img src="imagens/galeria/galeria_5.png" alt="Garra rasgando casco de nave" class="galeria__img" loading="lazy" />
+        <div class="galeria__caption">Câmera interna — ESS Vanguard</div>
+      </div>
+      <div class="galeria__item" id="galeria-item-6">
+        <img src="imagens/galeria/galeria_6.png" alt="Monstro em planeta congelado" class="galeria__img" loading="lazy" />
+        <div class="galeria__caption">Superfície de Kepler-442b</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightbox-close" aria-label="Fechar">&times;</button>
+    <img class="lightbox__img" id="lightbox-img" alt="" />
+    <p class="lightbox__caption" id="lightbox-caption"></p>
+  </div>
+
+  <!-- ===== SEÇÃO DOWNLOADS ===== -->
+  <section class="downloads" id="downloads">
+    <div class="downloads__inner">
+      <div class="downloads__icon">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+      </div>
+      <p class="downloads__kicker">Downloads</p>
+      <h2 class="downloads__title">Em Breve</h2>
+      <p class="downloads__desc">
+        Wallpapers em 4K, concept arts, trilha sonora e conteúdo exclusivo
+        estarão disponíveis em breve. Fique atento às transmissões da Frota Estelar.
+      </p>
+      <div class="downloads__bar">
+        <div class="downloads__bar-fill"></div>
+      </div>
+      <p class="downloads__status">Preparando arquivos para transmissão...</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <p class="footer__credit">Desenvolvido por <strong>Carlos Guedes</strong></p>
+      <p class="footer__sub">© 2247 Frota Estelar — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
