@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👽 O Monstro Estranho — Experiência Sci-Fi & Ameaça Galáctica 🌌🛸
+#  O Monstro Estranho — Experiência Sci-Fi & Ameaça Galáctica 
 
 **Uma narrativa digital interativa e imersiva de ficção científica que simula o acesso a terminais ultrassecretos da Frota Estelar sob ameaça alienígena.**
 
@@ -9,11 +9,11 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-[![Feito com Amor](https://img.shields.io/badge/Feito_com-MUITO_AMOR_❤️-ff0055?style=for-the-badge)](https://github.com/carlosguedes-dev)
+[![Feito com Amor](https://img.shields.io/badge/Feito_com-MUITO_AMOR_-ff0055?style=for-the-badge)](https://github.com/carlosguedes-dev)
 
 ---
 
-🔗 **[Acessar o Projeto Ao Vivo / Demonstração Online](https://carlosguedes-dev.github.io/monstro-estranho/)**
+ **[Acessar o Projeto Ao Vivo / Demonstração Online](https://carlosguedes-dev.github.io/monstro-estranho/)**
 
 ---
 
@@ -25,7 +25,7 @@
 
 ---
 
-## 📖 Sobre o Projeto
+##  Sobre o Projeto
 
 **O Monstro Estranho** é uma experiência web narrativa e interativa que transporta o usuário diretamente para os caixilhos e computadores de bordo de uma nave estelar em alerta vermelho. Combinando o encanto do design *Retrô-Futurista (Sci-Fi / Cyberpunk)* com tecnologias web modernas, a página simula a interceptação de relatórios confidenciais, transmissões de emergência e registros visuais de uma ameaça desconhecida nos confins da galáxia.
 
@@ -35,17 +35,17 @@ Desenvolvido com foco na excelência da experiência do usuário (UX) e narrativ
 
 ---
 
-## ✨ Principais Funcionalidades
+##  Principais Funcionalidades
 
-- 🌌 **Motor Starfield em Canvas 2D**: Fundo de estrelas em profundidade e movimento contínuo gerado de forma procedural em JavaScript puro, proporcionando imersão cósmica com alta eficiência computacional.
-- 📺 **Estética Retrô-Futurista & Efeito CRT Scanlines**: Sobreposições visuais em CSS3 que recriam linhas de varredura de antigos monitores da Frota Estelar, brilhos neon difusos e vinhetas escurecidas.
-- 🖼️ **Galeria de Relatórios com Sistema Lightbox**: Grid modular de fotos, interceptações de radar e arquivos de missão de observação estelar que podem ser ampliados e analisados em detalhes através de modais interativos.
-- 🔢 **Contadores de Estatísticas Galácticas em Tempo Real**: Números de tropas, anos-luz percorridos e alertas de ameaça que são contados com animação fluida no momento em que a seção entra na área de visualização do navegador.
-- 🛸 **Interface de Terminal com Glassmorphism**: Cards e painéis de dados com desfoque de fundo translucente (`backdrop-filter`), bordas luminosas e tipografia futurista inspirada em clássicos da ficção científica.
+-  **Motor Starfield em Canvas 2D**: Fundo de estrelas em profundidade e movimento contínuo gerado de forma procedural em JavaScript puro, proporcionando imersão cósmica com alta eficiência computacional.
+-  **Estética Retrô-Futurista & Efeito CRT Scanlines**: Sobreposições visuais em CSS3 que recriam linhas de varredura de antigos monitores da Frota Estelar, brilhos neon difusos e vinhetas escurecidas.
+-  **Galeria de Relatórios com Sistema Lightbox**: Grid modular de fotos, interceptações de radar e arquivos de missão de observação estelar que podem ser ampliados e analisados em detalhes através de modais interativos.
+-  **Contadores de Estatísticas Galácticas em Tempo Real**: Números de tropas, anos-luz percorridos e alertas de ameaça que são contados com animação fluida no momento em que a seção entra na área de visualização do navegador.
+-  **Interface de Terminal com Glassmorphism**: Cards e painéis de dados com desfoque de fundo translucente (`backdrop-filter`), bordas luminosas e tipografia futurista inspirada em clássicos da ficção científica.
 
 ---
 
-## 💻 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 A aplicação foi integralmente construída sob os pilares das tecnologias nativas da web, sem a utilização de bibliotecas externas, assegurando leveza e performance gráfica máxima:
 
@@ -56,7 +56,7 @@ A aplicação foi integralmente construída sob os pilares das tecnologias nativ
 
 ---
 
-## 📁 Estrutura de Arquivos
+##  Estrutura de Arquivos
 
 ```text
 monstro-estranho/
@@ -72,7 +72,7 @@ monstro-estranho/
 
 ---
 
-## 🚀 Como Executar o Projeto
+##  Como Executar o Projeto
 
 Assumir o controle dos terminais de monitoramento galáctico em sua máquina local é um processo rápido e sem complicações:
 
@@ -95,19 +95,19 @@ Assumir o controle dos terminais de monitoramento galáctico em sua máquina loc
 
 ---
 
-## 🤝 Como Contribuir
+##  Como Contribuir
 
 A Frota Estelar precisa de novos engenheiros de software! Se você tem ideias para novos relatórios alienígenas, otimizações no motor gráfico de Canvas, efeitos sonoros ou novos filtros de tela sci-fi, consulte o arquivo [CONTRIBUTING.md](CONTRIBUTING.md) e envie o seu *Pull Request*.
 
 ---
 
-## 📄 Licença
+##  Licença
 
 Este projeto é disponibilizado publicamente sob a licença de código aberto **MIT**. Veja o arquivo [LICENSE](LICENSE) para consultar os termos completos de uso e distribuição.
 
 ---
 
 <div align="center">
-  <p>Feito com todo o carinho e dedicação por <a href="https://github.com/carlosguedes-dev">Carlos Guedes</a> ❤️</p>
-  <p><b>Explorando os confins do código e do universo digital! 🚀🌌✨</b></p>
+  <p>Feito com todo o carinho e dedicação por <a href="https://github.com/carlosguedes-dev">Carlos Guedes</a> </p>
+  <p><b>Explorando os confins do código e do universo digital! </b></p>
 </div>

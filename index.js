@@ -179,7 +179,6 @@
   });
 
 
-  // ─── PARALLAX (subtle mouse-based) ────────
   const heroContent = document.querySelector('.hero__content');
 
   document.addEventListener('mousemove', (e) => {
@@ -232,7 +231,6 @@
     function update(now) {
       const elapsed = now - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      // ease-out-quart
       const eased = 1 - Math.pow(1 - progress, 4);
       const current = Math.round(eased * target);
       el.textContent = formatNumber(current);
@@ -302,7 +300,6 @@
   });
 
 
-  // ─── SCROLL SPY (active nav link) ──────────
   const sections = document.querySelectorAll('section[id]');
 
   function updateActiveNav() {
